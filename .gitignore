@@ -1,0 +1,5 @@
+*.out
+.vscode/
+ecg-analysis.c
+ecg
+venv/
